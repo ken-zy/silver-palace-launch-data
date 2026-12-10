@@ -1,0 +1,77 @@
+{
+  "game": "Silver Palace",
+  "version": "1.0",
+  "last_verified": "2026-12-10",
+  "source": "Official Dec 5, 2026 Launch Preview Livestream summary (final in-game text verified Dec 14)",
+  "currency": {
+    "name": "Reactor Crystal",
+    "cost_per_pull": 160
+  },
+  "pity_rules": {
+    "novice_beginner_banner": {
+      "hard_pity": 50,
+      "uses_currency": "Standard Ticket"
+    },
+    "standard_character_banner": {
+      "hard_pity": 80,
+      "uses_currency": "Standard Ticket"
+    },
+    "motive_weapon_banner": {
+      "hard_pity": 80,
+      "carries_over": true
+    },
+    "limited_character_banner": {
+      "hard_pity": 100,
+      "carries_over": true,
+      "off_banner_resets_100_counter": false,
+      "verification_note": "Based on Dec 5 preview summary; exact in-game probability disclosure verified live Dec 14."
+    },
+    "cosmetic_pool": {
+      "name": "Starlight Gleaning",
+      "combat_stats": false
+    }
+  },
+  "confirmed_launch_rewards": {
+    "standard_pulls": 110,
+    "limited_tickets": 10,
+    "event_crystals": 4200,
+    "redeem_code": {
+      "code": "SILVERPALACE1214",
+      "crystals": 1600,
+      "ounces": 30000,
+      "bonus_items": 7,
+      "valid_from": "2026-12-14",
+      "valid_until": "2026-12-21",
+      "timezone": "UTC+8"
+    },
+    "free_five_star_event": {
+      "event_name": "Fortnight of Deduction (14-Day Login)",
+      "character": "Cynthia II",
+      "signature_motive": "The Daydream Mystery"
+    }
+  },
+  "exploration_estimates_default": {
+    "launch_act_story_and_cases_crystals": 3200,
+    "silvernia_open_world_exploration_crystals": 4800,
+    "optional_high_completion_crystals": 3600,
+    "status": "Conservative pre-launch estimates; verified live Dec 14."
+  },
+  "version_1_0_banners": [
+    {
+      "phase": 1,
+      "starts": "2026-12-14",
+      "banner_name": "The Ant's Revenge",
+      "featured_character": "Cinderella",
+      "role_hint": "Ignis / Outlaw (Striker DPS)",
+      "signature_motive_banner": "The Burning Stone Mystery"
+    },
+    {
+      "phase": 2,
+      "starts": "TBD (cutover date locked Dec 14)",
+      "banner_name": "The Rose Upon the Rood of Blood",
+      "featured_character": "Red Rose",
+      "role_hint": "Ignis / Saviour",
+      "signature_motive_banner": "The Bloodbath Mystery"
+    }
+  ]
+}

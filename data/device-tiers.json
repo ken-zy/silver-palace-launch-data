@@ -1,0 +1,114 @@
+{
+  "game": "Silver Palace",
+  "version": "1.0",
+  "last_verified": "2026-12-10",
+  "source": "Official store listings, preview stream announcements, and technical test baselines",
+  "pre_download_date": "2026-12-11",
+  "global_launch_date": "2026-12-14",
+  "platforms": {
+    "windows_pc": {
+      "distribution": ["Official Independent Launcher", "Epic Games Store"],
+      "steam_at_launch": false,
+      "minimum": {
+        "cpu": "Intel Core i5-9400 / AMD Ryzen 5 2600",
+        "gpu": "NVIDIA GTX 1060 6GB",
+        "ram_gb": 16
+      },
+      "recommended": {
+        "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X",
+        "gpu": "NVIDIA RTX 2060 Super / RTX 3060+",
+        "ram_gb": 16
+      },
+      "storage": {
+        "installed_gb": 65,
+        "unpack_buffer_gb": 25,
+        "peak_required_gb": 90,
+        "ssd_strongly_recommended": true
+      }
+    },
+    "android": {
+      "distribution": ["Google Play"],
+      "minimum": {
+        "os": "Android 10+",
+        "soc": "Snapdragon 870 / 888",
+        "ram_gb": 8
+      },
+      "recommended": {
+        "os": "Android 12+",
+        "soc": "Snapdragon 8 Gen 2 / 8 Gen 3 / Dimensity 9300+",
+        "ram_gb": 12
+      },
+      "storage": {
+        "free_required_min_gb": 30,
+        "free_required_safe_gb": 35
+      }
+    },
+    "ios_ipados": {
+      "distribution": ["Apple App Store"],
+      "app_store_id": "6758292278",
+      "minimum": {
+        "os": "iOS 15+",
+        "device": "iPhone 13 (Apple A15)",
+        "ram_gb_recommended": 6
+      },
+      "recommended": {
+        "os": "iOS 15+",
+        "device": "iPhone 15 Pro / iPhone 16 series (A17 Pro+) or M-Series iPad",
+        "ram_gb_recommended": 8
+      },
+      "storage": {
+        "app_store_shell_gb": 3,
+        "free_required_min_gb": 30,
+        "free_required_safe_gb": 35,
+        "notes": "App Store ~3 GB listing is the base shell only; full UE5 assets download in-game starting Dec 11."
+      }
+    },
+    "ps5": {
+      "models": ["PS5 Standard", "PS5 Slim", "PS5 Pro"],
+      "storage_estimated_gb": 65,
+      "cross_save_status": "PC <-> Mobile verified under one Elementa account in prior testing; PS5 PSN linking steps verified live Dec 14."
+    },
+    "macos": {
+      "native_support": "Apple Silicon only (M1 / M2 / M3 / M4)",
+      "intel_mac_supported": false,
+      "minimum_os": "macOS 12.0+",
+      "recommended": "M2 / M3 / M4 + 16GB Unified Memory + Controller",
+      "storage_estimated_gb": 35
+    }
+  },
+  "mobile_soc_tiers": [
+    { "id": "apple-a18-pro", "label": "Apple A18 / A18 Pro / A19", "examples": ["iPhone 16", "iPhone 16 Pro"], "tier": "ultra" },
+    { "id": "apple-a17-pro", "label": "Apple A17 Pro / M-Series iPad", "examples": ["iPhone 15 Pro", "iPhone 15 Pro Max"], "tier": "ultra" },
+    { "id": "apple-a16", "label": "Apple A16 Bionic", "examples": ["iPhone 14 Pro", "iPhone 14 Pro Max"], "tier": "high" },
+    { "id": "apple-a15", "label": "Apple A15 Bionic", "examples": ["iPhone 13", "iPhone 13 Pro"], "tier": "minimum_pass" },
+    { "id": "apple-a14-older", "label": "Apple A14 / A13 or older", "examples": ["iPhone 12", "iPhone 11"], "tier": "below_minimum" },
+    { "id": "sd-8-elite", "label": "Snapdragon 8 Elite / 8 Gen 4", "examples": ["Galaxy S25", "Galaxy S25 Ultra"], "tier": "ultra" },
+    { "id": "sd-8-gen3", "label": "Snapdragon 8 Gen 3 / 8s Gen 3", "examples": ["Galaxy S24 Ultra", "Galaxy Z Fold 6"], "tier": "ultra" },
+    { "id": "sd-8-gen2", "label": "Snapdragon 8 Gen 2", "examples": ["Galaxy S23", "Galaxy S23 Ultra"], "tier": "recommended" },
+    { "id": "sd-8-gen1", "label": "Snapdragon 8 Gen 1 / 8+ Gen 1 / 7+ Gen 3", "examples": ["Galaxy S22", "Galaxy Z Flip 4"], "tier": "playable_medium" },
+    { "id": "sd-888-870", "label": "Snapdragon 888 / 870 / 7 Gen 3", "examples": ["Galaxy S21 (SD)", "POCO F3", "POCO F4"], "tier": "minimum_pass" },
+    { "id": "sd-mid-old", "label": "Snapdragon 778G / 695 / 6 Gen 1 or older", "examples": ["Galaxy A52s", "Redmi Note 12/13 5G"], "tier": "below_minimum" },
+    { "id": "dimensity-9300-9400", "label": "MediaTek Dimensity 9300 / 9400", "examples": ["vivo X100", "vivo X200", "OPPO Find X7/X8"], "tier": "ultra" },
+    { "id": "dimensity-8300-9200", "label": "MediaTek Dimensity 8300 / 9000 / 9200", "examples": ["POCO X6 Pro", "Xiaomi 13T Pro"], "tier": "playable_medium" },
+    { "id": "exynos-2400-2500", "label": "Samsung Exynos 2400 / 2500", "examples": ["Galaxy S24 (KR/EU)", "Galaxy S24 FE"], "tier": "playable_medium" },
+    { "id": "exynos-2200-older", "label": "Samsung Exynos 2200 / 2100 / 1380 / 1480", "examples": ["Galaxy S22 (EU)", "Galaxy S21 (KR/EU)"], "tier": "below_minimum" },
+    { "id": "tensor-g3-g4", "label": "Google Tensor G3 / G4", "examples": ["Pixel 8 / 8 Pro", "Pixel 9 / 9 Pro"], "tier": "playable_low_medium" }
+  ],
+  "pc_gpu_tiers": [
+    { "id": "rtx-4070-5090", "label": "RTX 4070 / 4080 / 4090 / RTX 50-Series", "tier": "ultra" },
+    { "id": "rtx-3060ti-4060", "label": "RTX 3060 Ti / 3070 / 4060 / 4060 Ti", "tier": "high" },
+    { "id": "rtx-2060-3060", "label": "RTX 2060 / 2070 / 3050 / 3060", "tier": "recommended" },
+    { "id": "gtx-1660-1070", "label": "GTX 1660 / 1660 Super / GTX 1070 / 1080", "tier": "playable_medium" },
+    { "id": "gtx-1060-1650", "label": "GTX 1060 6GB / GTX 1650 / RTX 2050 Laptop", "tier": "minimum_pass" },
+    { "id": "rx-7700-7900", "label": "AMD RX 7700 XT / 7800 XT / 7900 XT / XTX", "tier": "ultra" },
+    { "id": "rx-6600-7600", "label": "AMD RX 6600 / 6700 XT / 7600", "tier": "recommended" },
+    { "id": "rx-580-5600", "label": "AMD RX 580 / RX 5500 XT / RX 6500 XT", "tier": "minimum_pass" },
+    { "id": "intel-arc-igpu", "label": "Intel Iris Xe / UHD / AMD Radeon 680M·780M iGPU", "tier": "below_minimum" }
+  ],
+  "other_devices": [
+    { "id": "mac-apple-silicon", "label": "Apple Silicon Mac (M1 / M2 / M3 / M4)", "status": "app_store_listed_verify_dec_11" },
+    { "id": "mac-intel", "label": "Intel Mac (2020 or earlier)", "status": "unsupported" },
+    { "id": "steam-deck-handheld", "label": "Steam Deck / ROG Ally / PC Handheld", "status": "workaround_non_steam_launcher" },
+    { "id": "cloud-geforce-now", "label": "Low-Spec PC / Cloud Option", "status": "pending_official_cloud_status" }
+  ]
+}
