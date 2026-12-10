@@ -28,6 +28,11 @@ python3 scripts/validate_data.py
 | `/web-event-guide/` | Mystery Unveiled web event guide (`https://silverpalacelab.com/web-event-guide/`) |
 | `/ko/specs/` & `/ko/bm-calculator/` | Korean specs & BM calculators (`https://silverpalacelab.com/ko/specs/`, `https://silverpalacelab.com/ko/bm-calculator/`) |
 
+## Reference Notes
+
+- [Silver Palace 1.0 Launch Math (Substack)](https://silverpalacelab.substack.com/p/silver-palace-10-launch-math-can) — Breakdown of confirmed Dec 5 launch rewards vs. exploration estimates.
+- [Modeling Hardware Compatibility & Multi-Threshold Pity Math with Static JSON (DEV)](https://dev.to/silverpalacelab/modeling-hardware-compatibility-multi-threshold-pity-math-with-static-json-3aaf) — Implementation notes on the JSON tiers and validator.
+
 ## Data Policy
 
 *Disclaimer: Unofficial fan-maintained dataset. Not affiliated with Elementa or Silver Studio. All figures come from official announcements, store pages, or verified post-release testing. No datamined files are accepted.*
