@@ -1,92 +1,105 @@
 {
   "game": "Silver Palace",
   "version": "1.0",
-  "last_verified": "2026-12-10",
-  "source": "Official store listings, preview stream announcements, and technical test baselines",
+  "last_verified": "2026-12-11",
+  "source": "Official Dec 11 Global Launch & PS5 FAQs, live store pages, and hands-on Dec 11 pre-download measurements",
   "pre_download_date": "2026-12-11",
   "global_launch_date": "2026-12-14",
+  "global_launch_utc8": "2026-12-14T11:00:00+08:00",
   "platforms": {
     "windows_pc": {
-      "distribution": ["Official Independent Launcher", "Epic Games Store"],
+      "distribution": [
+        "Official Independent Launcher",
+        "Epic Games Store",
+        "Google Play Games on PC"
+      ],
       "steam_at_launch": false,
       "minimum": {
-        "cpu": "Intel Core i5-9400 / AMD Ryzen 5 2600",
-        "gpu": "NVIDIA GTX 1060 6GB",
-        "ram_gb": 16
+        "os": "Windows 10 22H2 (64-bit)",
+        "cpu": "Intel Core i7-8700 / AMD Ryzen 5 3600",
+        "gpu": "NVIDIA GTX 1060 6GB / AMD RX 580 8GB / Intel Arc A580",
+        "ram_gb": 12
       },
       "recommended": {
-        "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X",
-        "gpu": "NVIDIA RTX 2060 Super / RTX 3060+",
+        "os": "Windows 11 (64-bit)",
+        "cpu": "Intel Core i7-12700 / AMD Ryzen 7 5800X",
+        "gpu": "NVIDIA RTX 3060 / AMD RX 6600 XT / Intel Arc A750 (8GB VRAM)",
         "ram_gb": 16
       },
       "storage": {
+        "launcher_installer_mb": 233.14,
+        "verified_preload_download_gb": 41.66,
         "installed_gb": 65,
-        "unpack_buffer_gb": 25,
-        "peak_required_gb": 90,
-        "ssd_strongly_recommended": true
+        "unpack_buffer_gb": 50,
+        "peak_required_gb": 115,
+        "ssd_strongly_recommended": true,
+        "notes": "Hands-on verified Dec 11: SilverPalace_1.2.8_2345.exe (233.14 MB) downloads a 41.66 GB client (v1.0.0.0) and requires 115.00 GB free SSD space to unpack. Launcher checks NVIDIA drivers (596.49+ recommended). Uninstall prior Dichotomy Beta clients first."
       }
     },
     "android": {
       "distribution": ["Google Play"],
       "minimum": {
-        "os": "Android 10+",
-        "soc": "Snapdragon 870 / 888",
+        "os": "Android 12+",
+        "soc": "Snapdragon 8 Gen 1 / Dimensity 9000",
         "ram_gb": 8
       },
       "recommended": {
-        "os": "Android 12+",
-        "soc": "Snapdragon 8 Gen 2 / 8 Gen 3 / Dimensity 9300+",
-        "ram_gb": 12
+        "os": "Android 15",
+        "soc": "Snapdragon 8 Gen 3 / Dimensity 9300+",
+        "ram_gb": 8
       },
       "storage": {
+        "store_shell_mb": 477,
+        "verified_in_app_download_gb": 19.59,
         "free_required_min_gb": 30,
-        "free_required_safe_gb": 35
+        "free_required_safe_gb": 35,
+        "notes": "Hands-on verified Dec 11 on OnePlus 11: 477 MB Play Store base package + 19.59 GB in-app download. Official Dec 11 FAQ recommends 35 GB free."
       }
     },
     "ios_ipados": {
       "distribution": ["Apple App Store"],
       "app_store_id": "6758292278",
       "minimum": {
-        "os": "iOS 15+",
-        "device": "iPhone 13 (Apple A15)",
+        "os": "iOS 16+",
+        "device": "iPhone 13 Pro / A15+ iPad",
         "ram_gb_recommended": 6
       },
       "recommended": {
-        "os": "iOS 15+",
-        "device": "iPhone 15 Pro / iPhone 16 series (A17 Pro+) or M-Series iPad",
+        "os": "iOS 26+",
+        "device": "iPhone 15 Pro / A17+ iPad",
         "ram_gb_recommended": 8
       },
       "storage": {
-        "app_store_shell_gb": 3,
-        "free_required_min_gb": 30,
-        "free_required_safe_gb": 35,
-        "notes": "App Store ~3 GB listing is the base shell only; full UE5 assets download in-game starting Dec 11."
+        "app_store_shell_gb": 3.43,
+        "verified_in_app_download_gb": 19.27,
+        "free_required_min_gb": 35,
+        "free_required_safe_gb": 40,
+        "notes": "Hands-on verified Dec 11 on App Store v1.0.2: 3.43 GB base wrapper + 19.27 GB in-app download. Official Dec 11 FAQ recommends 40 GB free."
       }
     },
     "ps5": {
       "models": ["PS5 Standard", "PS5 Slim", "PS5 Pro"],
-      "storage_estimated_gb": 65,
-      "cross_save_status": "PC <-> Mobile verified under one Elementa account in prior testing; PS5 PSN linking steps verified live Dec 14."
+      "storage_estimated_gb": 75,
+      "cross_save_status": "Official Dec 11 PS5 FAQ: Link an email to your Elementa Account first (Google/Facebook SSO cannot sign into PS5 directly), then choose 'Link Elementa Account' on PS5 and pick the same server (Americas / Asia / Europe / HK-MO-TW). PSN unlinking is allowed once only."
     },
     "macos": {
-      "native_support": "Apple Silicon only (M1 / M2 / M3 / M4)",
+      "native_support": false,
+      "apple_silicon_supported": false,
       "intel_mac_supported": false,
-      "minimum_os": "macOS 12.0+",
-      "recommended": "M2 / M3 / M4 + 16GB Unified Memory + Controller",
-      "storage_estimated_gb": 35
+      "notes": "Confirmed Dec 11: Silver Palace does not offer a native macOS or Mac App Store client (App Store listing is iOS/iPadOS only)."
     }
   },
   "mobile_soc_tiers": [
     { "id": "apple-a18-pro", "label": "Apple A18 / A18 Pro / A19", "examples": ["iPhone 16", "iPhone 16 Pro"], "tier": "ultra" },
     { "id": "apple-a17-pro", "label": "Apple A17 Pro / M-Series iPad", "examples": ["iPhone 15 Pro", "iPhone 15 Pro Max"], "tier": "ultra" },
     { "id": "apple-a16", "label": "Apple A16 Bionic", "examples": ["iPhone 14 Pro", "iPhone 14 Pro Max"], "tier": "high" },
-    { "id": "apple-a15", "label": "Apple A15 Bionic", "examples": ["iPhone 13", "iPhone 13 Pro"], "tier": "minimum_pass" },
+    { "id": "apple-a15", "label": "Apple A15 Bionic", "examples": ["iPhone 13 Pro", "iPad mini 6"], "tier": "minimum_pass" },
     { "id": "apple-a14-older", "label": "Apple A14 / A13 or older", "examples": ["iPhone 12", "iPhone 11"], "tier": "below_minimum" },
     { "id": "sd-8-elite", "label": "Snapdragon 8 Elite / 8 Gen 4", "examples": ["Galaxy S25", "Galaxy S25 Ultra"], "tier": "ultra" },
     { "id": "sd-8-gen3", "label": "Snapdragon 8 Gen 3 / 8s Gen 3", "examples": ["Galaxy S24 Ultra", "Galaxy Z Fold 6"], "tier": "ultra" },
     { "id": "sd-8-gen2", "label": "Snapdragon 8 Gen 2", "examples": ["Galaxy S23", "Galaxy S23 Ultra"], "tier": "recommended" },
-    { "id": "sd-8-gen1", "label": "Snapdragon 8 Gen 1 / 8+ Gen 1 / 7+ Gen 3", "examples": ["Galaxy S22", "Galaxy Z Flip 4"], "tier": "playable_medium" },
-    { "id": "sd-888-870", "label": "Snapdragon 888 / 870 / 7 Gen 3", "examples": ["Galaxy S21 (SD)", "POCO F3", "POCO F4"], "tier": "minimum_pass" },
+    { "id": "sd-8-gen1", "label": "Snapdragon 8 Gen 1 / 8+ Gen 1 / 7+ Gen 3", "examples": ["Galaxy S22", "Galaxy Z Flip 4"], "tier": "minimum_pass" },
+    { "id": "sd-888-870", "label": "Snapdragon 888 / 870 / 7 Gen 3", "examples": ["Galaxy S21 (SD)", "POCO F3", "POCO F4"], "tier": "borderline" },
     { "id": "sd-mid-old", "label": "Snapdragon 778G / 695 / 6 Gen 1 or older", "examples": ["Galaxy A52s", "Redmi Note 12/13 5G"], "tier": "below_minimum" },
     { "id": "dimensity-9300-9400", "label": "MediaTek Dimensity 9300 / 9400", "examples": ["vivo X100", "vivo X200", "OPPO Find X7/X8"], "tier": "ultra" },
     { "id": "dimensity-8300-9200", "label": "MediaTek Dimensity 8300 / 9000 / 9200", "examples": ["POCO X6 Pro", "Xiaomi 13T Pro"], "tier": "playable_medium" },
@@ -101,12 +114,12 @@
     { "id": "gtx-1660-1070", "label": "GTX 1660 / 1660 Super / GTX 1070 / 1080", "tier": "playable_medium" },
     { "id": "gtx-1060-1650", "label": "GTX 1060 6GB / GTX 1650 / RTX 2050 Laptop", "tier": "minimum_pass" },
     { "id": "rx-7700-7900", "label": "AMD RX 7700 XT / 7800 XT / 7900 XT / XTX", "tier": "ultra" },
-    { "id": "rx-6600-7600", "label": "AMD RX 6600 / 6700 XT / 7600", "tier": "recommended" },
-    { "id": "rx-580-5600", "label": "AMD RX 580 / RX 5500 XT / RX 6500 XT", "tier": "minimum_pass" },
+    { "id": "rx-6600-7600", "label": "AMD RX 6600 / 6600 XT / 6700 XT / 7600", "tier": "recommended" },
+    { "id": "rx-580-5600", "label": "AMD RX 580 8GB / RX 5500 XT / RX 6500 XT / Intel Arc A580", "tier": "minimum_pass" },
     { "id": "intel-arc-igpu", "label": "Intel Iris Xe / UHD / AMD Radeon 680M·780M iGPU", "tier": "below_minimum" }
   ],
   "other_devices": [
-    { "id": "mac-apple-silicon", "label": "Apple Silicon Mac (M1 / M2 / M3 / M4)", "status": "app_store_listed_verify_dec_11" },
+    { "id": "mac-apple-silicon", "label": "Apple Silicon Mac (M1 / M2 / M3 / M4)", "status": "unsupported" },
     { "id": "mac-intel", "label": "Intel Mac (2020 or earlier)", "status": "unsupported" },
     { "id": "steam-deck-handheld", "label": "Steam Deck / ROG Ally / PC Handheld", "status": "workaround_non_steam_launcher" },
     { "id": "cloud-geforce-now", "label": "Low-Spec PC / Cloud Option", "status": "pending_official_cloud_status" }

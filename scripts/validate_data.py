@@ -20,15 +20,30 @@ def validate_device_tiers(data: dict) -> None:
     pc = data["platforms"]["windows_pc"]
     storage = pc["storage"]
     expected_peak = storage["installed_gb"] + storage["unpack_buffer_gb"]
-    assert storage["peak_required_gb"] == expected_peak, (
-        f"PC peak storage mismatch: {storage['peak_required_gb']} != {expected_peak}"
+    assert storage["peak_required_gb"] == expected_peak == 115, (
+        f"PC peak storage mismatch: {storage['peak_required_gb']} != {expected_peak} (expected 115)"
     )
-    assert pc["minimum"]["ram_gb"] == 16, "PC minimum RAM should be 16 GB"
+    assert storage["verified_preload_download_gb"] == 41.66, (
+        f"PC verified preload download mismatch: {storage['verified_preload_download_gb']}"
+    )
+    assert pc["minimum"]["ram_gb"] == 12, "PC minimum RAM should be 12 GB (Dec 11 official FAQ)"
     assert data["platforms"]["android"]["minimum"]["ram_gb"] == 8, (
         "Android minimum RAM should be 8 GB"
     )
-    assert data["platforms"]["ios_ipados"]["minimum"]["os"] == "iOS 15+", (
-        "iOS minimum OS should be iOS 15+"
+    assert data["platforms"]["android"]["storage"]["free_required_safe_gb"] == 35, (
+        "Android recommended free storage should be 35 GB"
+    )
+    assert data["platforms"]["ios_ipados"]["minimum"]["os"] == "iOS 16+", (
+        "iOS minimum OS should be iOS 16+ (Dec 11 official FAQ)"
+    )
+    assert data["platforms"]["ios_ipados"]["storage"]["free_required_safe_gb"] == 40, (
+        "iOS recommended free storage should be 40 GB (Dec 11 official FAQ)"
+    )
+    assert data["platforms"]["ps5"]["storage_estimated_gb"] == 75, (
+        "PS5 recommended storage should be 75 GB (Dec 11 official FAQ)"
+    )
+    assert data["platforms"]["macos"]["native_support"] is False, (
+        "macOS should be marked unsupported (confirmed Dec 11)"
     )
     assert len(data["mobile_soc_tiers"]) >= 10, "Expected mobile SoC tiers list"
     assert len(data["pc_gpu_tiers"]) >= 8, "Expected PC GPU tiers list"

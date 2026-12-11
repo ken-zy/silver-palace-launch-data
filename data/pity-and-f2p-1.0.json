@@ -1,8 +1,9 @@
 {
   "game": "Silver Palace",
   "version": "1.0",
-  "last_verified": "2026-12-10",
-  "source": "Official Dec 5, 2026 Launch Preview Livestream summary (final in-game text verified Dec 14)",
+  "last_verified": "2026-12-11",
+  "global_launch_utc8": "2026-12-14T11:00:00+08:00",
+  "source": "Official Dec 5, 2026 Launch Preview Livestream summary & Dec 11 35M pre-registration milestone confirmation (final in-game text verified Dec 14)",
   "currency": {
     "name": "Reactor Crystal",
     "cost_per_pull": 160
