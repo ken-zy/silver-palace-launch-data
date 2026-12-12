@@ -1,9 +1,13 @@
 {
   "game": "Silver Palace",
   "version": "1.0",
-  "last_verified": "2026-12-11",
+  "last_verified": "2026-12-12",
   "global_launch_utc8": "2026-12-14T11:00:00+08:00",
-  "source": "Official Dec 5, 2026 Launch Preview Livestream summary & Dec 11 35M pre-registration milestone confirmation (final in-game text verified Dec 14)",
+  "source": "Official Dec 5 preview stream, Dec 11 35M milestone, and Dec 12 4-language Version 1.0 Calendar & probability notices",
+  "server_resets": {
+    "daily": "04:00 server time",
+    "weekly": "Monday 04:00 server time"
+  },
   "currency": {
     "name": "Reactor Crystal",
     "cost_per_pull": 160
@@ -19,17 +23,23 @@
     },
     "motive_weapon_banner": {
       "hard_pity": 80,
+      "base_five_star_rate": 0.004,
+      "consolidated_rate_with_pity": 0.015,
       "carries_over": true
     },
     "limited_character_banner": {
       "hard_pity": 100,
+      "base_five_star_rate": 0.004,
+      "consolidated_rate_with_pity": 0.014,
       "carries_over": true,
       "off_banner_resets_100_counter": false,
-      "verification_note": "Based on Dec 5 preview summary; exact in-game probability disclosure verified live Dec 14."
+      "verification_note": "Official Dec 12 notice: 0.4% base 5-star rate; 1.4% consolidated limited character rate with 100 hard pity (carries over, off-banner does not reset); 1.5% consolidated limited motive rate with 80 hard pity."
     },
     "cosmetic_pool": {
       "name": "Starlight Gleaning",
-      "combat_stats": false
+      "first_draw_free": true,
+      "combat_stats": false,
+      "ends_utc8": "2027-01-25T05:59:59+08:00"
     }
   },
   "confirmed_launch_rewards": {
@@ -60,7 +70,8 @@
   "version_1_0_banners": [
     {
       "phase": 1,
-      "starts": "2026-12-14",
+      "starts": "2026-12-14T11:00:00+08:00",
+      "ends": "2027-01-04T11:59:59+08:00",
       "banner_name": "The Ant's Revenge",
       "featured_character": "Cinderella",
       "role_hint": "Ignis / Outlaw (Striker DPS)",
@@ -68,7 +79,8 @@
     },
     {
       "phase": 2,
-      "starts": "TBD (cutover date locked Dec 14)",
+      "starts": "2027-01-04T12:00:00+08:00",
+      "ends": "2027-01-25T05:59:59+08:00",
       "banner_name": "The Rose Upon the Rood of Blood",
       "featured_character": "Red Rose",
       "role_hint": "Ignis / Saviour",

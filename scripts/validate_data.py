@@ -62,7 +62,15 @@ def validate_pity_and_f2p(data: dict) -> dict[str, float]:
     assert rules["novice_beginner_banner"]["hard_pity"] == 50
     assert rules["standard_character_banner"]["hard_pity"] == 80
     assert rules["motive_weapon_banner"]["hard_pity"] == 80
+    assert rules["motive_weapon_banner"]["base_five_star_rate"] == 0.004
+    assert rules["motive_weapon_banner"]["consolidated_rate_with_pity"] == 0.015
     assert rules["limited_character_banner"]["hard_pity"] == 100
+    assert rules["limited_character_banner"]["base_five_star_rate"] == 0.004
+    assert rules["limited_character_banner"]["consolidated_rate_with_pity"] == 0.014
+    assert rules["cosmetic_pool"]["first_draw_free"] is True
+    assert rules["cosmetic_pool"]["combat_stats"] is False
+    assert data["server_resets"]["daily"] == "04:00 server time"
+    assert data["server_resets"]["weekly"] == "Monday 04:00 server time"
 
     rewards = data["confirmed_launch_rewards"]
     confirmed_crystals = rewards["event_crystals"] + rewards["redeem_code"]["crystals"]
@@ -88,12 +96,39 @@ def validate_pity_and_f2p(data: dict) -> dict[str, float]:
     }
 
 
+def validate_events_calendar(data: dict) -> None:
+    assert data["server_resets"]["daily"] == "04:00 server time"
+    assert data["server_resets"]["weekly"] == "Monday 04:00 server time"
+    calendars = data["interactive_calendars"]
+    expected = {
+        "en": "https://silverpalacelab.com/events/",
+        "ko": "https://silverpalacelab.com/ko/events/",
+        "ja": "https://silverpalacelab.com/ja/events/",
+        "zh-tw": "https://silverpalacelab.com/zh-tw/events/",
+    }
+    assert calendars == expected, f"Interactive calendar URL mismatch: {calendars}"
+    event_ids = {item["id"] for item in data["events"]}
+    required_ids = {
+        "mystery-unveiled-web-predraw",
+        "global-launch-and-login-events",
+        "redeem-code-silverpalace1214",
+        "banner-1-0-phase-1-cinderella",
+        "banner-1-0-phase-2-red-rose",
+        "starlight-gleaning-cosmetic",
+        "truthfinders-warrant-battle-pass",
+        "version-1-1-launch",
+    }
+    assert required_ids.issubset(event_ids), f"Missing event IDs: {required_ids - event_ids}"
+
+
 def main() -> int:
     devices = load_json("data/device-tiers.json")
     pity = load_json("data/pity-and-f2p-1.0.json")
+    events = load_json("data/events-calendar-1.0.json")
 
     validate_device_tiers(devices)
     summary = validate_pity_and_f2p(pity)
+    validate_events_calendar(events)
 
     print("OK: data/device-tiers.json validated.")
     print(
@@ -102,6 +137,7 @@ def main() -> int:
         f"default total={summary['default_total_limited_pulls']:.2f} pulls, "
         f"standard={summary['standard_pulls']:.0f} pulls)."
     )
+    print(f"OK: data/events-calendar-1.0.json validated ({len(events['events'])} events, 4 locales).")
     return 0
 
 

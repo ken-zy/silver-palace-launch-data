@@ -1,0 +1,116 @@
+{
+  "game": "Silver Palace",
+  "version": "1.0",
+  "last_verified": "2026-12-12",
+  "source": "Official Dec 12, 2026 4-language Version 1.0 Calendar & Truthfinder's Warrant / Banner announcements",
+  "server_resets": {
+    "daily": "04:00 server time",
+    "weekly": "Monday 04:00 server time",
+    "confirmed_by": "Truthfinder's Warrant official notice (Dec 12, 2026)"
+  },
+  "events": [
+    {
+      "id": "mystery-unveiled-web-predraw",
+      "names": {
+        "en": "Mystery Unveiled (Web Pre-Draw)",
+        "ko": "미스터리 개막",
+        "ja": "難事件発生",
+        "zh-tw": "疑案開幕"
+      },
+      "draw_ends": "2026-12-13T23:59:59+08:00",
+      "claim_window": {
+        "starts": "2026-12-14T11:00:00+08:00",
+        "ends": "2026-12-29T10:00:00+08:00",
+        "note": "Two-step web inventory claim after creating in-game character."
+      }
+    },
+    {
+      "id": "global-launch-and-login-events",
+      "names": {
+        "en": "Global Launch + Opening Sign In (10 Limited Pulls) + Fortnight of Deduction (Free 5★ Cynthia II & Signature Motive)",
+        "ko": "글로벌 정식 출시 + 오픈 출석(한정 10연) + 14일 출석 이벤트(5★ 신시아 2세+전용 모티브)",
+        "ja": "グローバル正式リリース + 開幕ログイン(限定10連) + 14日間の再演(5★シンシア2世+専用モーティヴ)",
+        "zh-tw": "全球公測開服 + 開幕簽到(10連限定抽) + 十四日推演(免費5★馨西亞二世+專屬動機卡)"
+      },
+      "starts": "2026-12-14T11:00:00+08:00",
+      "kst_jst_launch": "2026-12-14T12:00:00+09:00"
+    },
+    {
+      "id": "redeem-code-silverpalace1214",
+      "code": "SILVERPALACE1214",
+      "starts": "2026-12-14T11:00:00+08:00",
+      "ends": "2026-12-21T23:59:59+08:00",
+      "reward_summary": "1,600 Reactor Crystals (10 pulls) + 30,000 Ounces + 7 launch items; still the only valid universal code after Dec 12 JP pre-launch stream."
+    },
+    {
+      "id": "banner-1-0-phase-1-cinderella",
+      "names": {
+        "en": "The Ant's Revenge (Cinderella)",
+        "ko": "개미의 복수 (신데렐라)",
+        "ja": "復讐の蟻 (シンデレラ)",
+        "zh-tw": "螻蟻的復仇 (灰姑娘)"
+      },
+      "starts": "2026-12-14T11:00:00+08:00",
+      "ends": "2027-01-04T11:59:59+08:00"
+    },
+    {
+      "id": "banner-1-0-phase-2-red-rose",
+      "names": {
+        "en": "The Rose Upon the Rood of Blood (Red Rose)",
+        "ko": "핏빛 성상에 피어난 장미 (레드 로즈)",
+        "ja": "血染めの聖像に咲くバラ (レッドローズ)",
+        "zh-tw": "血色聖像枝頭的玫瑰 (紅薔薇)"
+      },
+      "starts": "2027-01-04T12:00:00+08:00",
+      "ends": "2027-01-25T05:59:59+08:00"
+    },
+    {
+      "id": "starlight-gleaning-cosmetic",
+      "names": {
+        "en": "Starlight Gleaning",
+        "ko": "별을 줍는 밤",
+        "ja": "宵闇の星",
+        "zh-tw": "拾星入夜"
+      },
+      "starts": "2026-12-14T11:00:00+08:00",
+      "ends": "2027-01-25T05:59:59+08:00",
+      "first_draw_free": true,
+      "combat_stats": false,
+      "f2p_note": "Claim the free first draw and stop; cosmetics grant zero combat stats."
+    },
+    {
+      "id": "truthfinders-warrant-battle-pass",
+      "names": {
+        "en": "Truthfinder's Warrant",
+        "ko": "탐정의 지령",
+        "ja": "探偵パス",
+        "zh-tw": "偵探行令"
+      },
+      "starts": "2026-12-14T11:00:00+08:00",
+      "paid_unlock_cutoff_server_time": "2027-02-17T02:59:59",
+      "ends_server_time": "2027-02-17T03:59:59"
+    },
+    {
+      "id": "version-1-1-launch",
+      "names": {
+        "en": "Version 1.1: Of Bygone Dreams and First Snow (New 5★ Bunsen)",
+        "ko": "1.1 버전: 지난날의 소망과 첫눈 (신규 5★ 분젠)",
+        "ja": "Ver.1.1：古き願いと新雪 (新★5 ブンゼン)",
+        "zh-tw": "1.1 版本：舊願與新雪 (新5★ 絆生)"
+      },
+      "date": "2027-01-25",
+      "featured_character": {
+        "en": "Bunsen",
+        "ko": "분젠",
+        "ja": "ブンゼン",
+        "zh-tw": "絆生"
+      }
+    }
+  ],
+  "interactive_calendars": {
+    "en": "https://silverpalacelab.com/events/",
+    "ko": "https://silverpalacelab.com/ko/events/",
+    "ja": "https://silverpalacelab.com/ja/events/",
+    "zh-tw": "https://silverpalacelab.com/zh-tw/events/"
+  }
+}

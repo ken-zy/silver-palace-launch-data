@@ -1,6 +1,22 @@
 # silver-palace-launch-data
 
-Community-maintained JSON datasets for **Silver Palace** (Pre-download: Live Dec 11, 2026 | Global Launch: Dec 14, 2026 at 11:00 UTC+8), sourced strictly from official broadcasts, Dec 11 Global Launch & PS5 FAQs, live store pages, and hands-on pre-download checks. Used by **[Silver Palace Lab](https://silverpalacelab.com/)** (an independent, ad-free web toolkit).
+Community-maintained JSON datasets for **Silver Palace** (Pre-download: Live Dec 11, 2026 | Global Launch: Dec 14, 2026 at 11:00 UTC+8), sourced strictly from official broadcasts, Dec 11 Global Launch & PS5 FAQs, Dec 12 4-language Version 1.0 Calendar & probability notices, live store pages, and hands-on pre-download checks. Used by **[Silver Palace Lab](https://silverpalacelab.com/)** (an independent, ad-free web toolkit).
+
+## Dec 12 Official Version 1.0 Calendar, Resets & Rates
+
+- **Server Resets**: Daily at **`04:00` server time**; Weekly on **Monday `04:00` server time** (confirmed via *Truthfinder's Warrant* official notice).
+- **1.0 Limited 5★ Rates**: **`0.4%` base**; consolidated rate with pity: **`1.4%`** on Limited Character banners (100 hard pity, carries over, off-banner 5★ does not reset) and **`1.5%`** on Limited Motive banners (80 hard pity).
+
+| Window (UTC+8 unless noted) | Milestone / Event | Key Notes |
+| :--- | :--- | :--- |
+| Ends **Dec 13, 23:59** | *Mystery Unveiled* Web Pre-Draw | Drawing ends Dec 13; two-step web inventory claim open **Dec 14 11:00 – Dec 29 10:00**. |
+| **Dec 14, 11:00** (`12:00 KST/JST`) | Global Launch + *Opening Sign In* + *Fortnight of Deduction* | 10 limited pulls from Opening Sign In; free 5★ **Cynthia II** + signature Motive over 14 days. |
+| **Dec 14 – Dec 21, 23:59** | Redeem Code `SILVERPALACE1214` | `1,600` Reactor Crystals (10 pulls) + bonus items; still the only valid universal code after Dec 12 JP pre-launch stream. |
+| **Dec 14 – Jan 4, 11:59** | 1.0 Phase 1: *The Ant's Revenge* (**Cinderella**) | Limited Character (100 hard pity) + *The Burning Stone Mystery* Motive (80 hard pity). |
+| **Jan 4, 12:00 – Jan 25, 05:59** | 1.0 Phase 2: *The Rose Upon the Rood of Blood* (**Red Rose**) | Limited Character (100 hard pity) + *The Bloodbath Mystery* Motive (80 hard pity). |
+| **Dec 14 – Jan 25, 05:59** | *Starlight Gleaning* (Cosmetic Pool) | **First draw FREE**, zero combat stats (F2P: claim the free draw and stop). |
+| **Dec 14 – Feb 17, 03:59:59** | *Truthfinder's Warrant* (Battle Pass) | Paid unlock closes at `02:59:59` server time on Feb 17. |
+| **Jan 25, 2027** | Version 1.1: *Of Bygone Dreams and First Snow* | Debuts new 5★ **Bunsen** (`분젠` / `ブンゼン` / `絆生`). |
 
 ## Dec 11 Verified Pre-Download & Storage Summary
 
@@ -15,8 +31,9 @@ Community-maintained JSON datasets for **Silver Palace** (Pre-download: Live Dec
 ## What's in This Repository
 
 - `data/device-tiers.json` — Dec 11 official FAQ specs, hands-on preload sizes, and PC / Android / iOS chipset tiers (Windows PC, Android, iOS/iPadOS, PS5; macOS marked unsupported).
-- `data/pity-and-f2p-1.0.json` — Official Dec 5 preview stream 50/80/100 banner parameters and Version 1.0 confirmed launch rewards (35M pre-registration milestone unlocked).
-- `scripts/validate_data.py` — Lightweight validator checking pull totals, crystal math (160/pull), storage buffer arithmetic, and JSON integrity.
+- `data/pity-and-f2p-1.0.json` — Official 50/80/100 banner parameters, Dec 12 disclosed rates (`0.4%` base / `1.4%` char / `1.5%` motive), server resets (`04:00`), and Version 1.0 confirmed launch rewards.
+- `data/events-calendar-1.0.json` — Dec 12 official 4-language Version 1.0 event deadlines, banner cutover schedule, *Starlight Gleaning* free first draw, *Truthfinder's Warrant*, and Version 1.1 (*Bunsen*) date.
+- `scripts/validate_data.py` — Lightweight validator checking pull totals, crystal math (160/pull), disclosed rates, calendar integrity, and storage buffer arithmetic.
 
 ### Quick Validation
 
@@ -29,6 +46,7 @@ python3 scripts/validate_data.py
 | Route | Purpose |
 | :--- | :--- |
 | `/` | Launch countdown & hub (`https://silverpalacelab.com/`) |
+| `/events/` | 1.0 Official Events Calendar with local timezone conversion & `.ics` export (`https://silverpalacelab.com/events/`) |
 | `/pre-download-guide/` | Dec 11 verified sizes, official download links, PS5 FAQ (`https://silverpalacelab.com/pre-download-guide/`) |
 | `/device-checker/` | PC / Android / iOS / PS5 specs & storage checker (`https://silverpalacelab.com/device-checker/`) |
 | `/pity-calculator/` | 50/80/100 pity & 1.0 F2P pull planner (`https://silverpalacelab.com/pity-calculator/`) |
@@ -36,8 +54,9 @@ python3 scripts/validate_data.py
 | `/reroll-guide/` | Reroll odds & time estimate (`https://silverpalacelab.com/reroll-guide/`) |
 | `/redeem-codes/` | Verified codes including `SILVERPALACE1214` (`https://silverpalacelab.com/redeem-codes/`) |
 | `/web-event-guide/` | Mystery Unveiled web event guide (`https://silverpalacelab.com/web-event-guide/`) |
-| `/ko/specs/` & `/ko/bm-calculator/` | Korean specs & BM calculators (`https://silverpalacelab.com/ko/specs/`, `https://silverpalacelab.com/ko/bm-calculator/`) |
-| `/ja/` & `/zh-tw/` | Japanese & Traditional Chinese hubs (`https://silverpalacelab.com/ja/`, `https://silverpalacelab.com/zh-tw/`) |
+| `/ko/events/`, `/ko/specs/`, `/ko/bm-calculator/` | Korean events calendar, specs & BM calculators (`https://silverpalacelab.com/ko/events/`, `https://silverpalacelab.com/ko/specs/`, `https://silverpalacelab.com/ko/bm-calculator/`) |
+| `/ja/` & `/ja/events/` | Japanese hub & 1.0 events calendar (`https://silverpalacelab.com/ja/`, `https://silverpalacelab.com/ja/events/`) |
+| `/zh-tw/` & `/zh-tw/events/` | Traditional Chinese hub & 1.0 events calendar (`https://silverpalacelab.com/zh-tw/`, `https://silverpalacelab.com/zh-tw/events/`) |
 
 ## Reference Notes
 
