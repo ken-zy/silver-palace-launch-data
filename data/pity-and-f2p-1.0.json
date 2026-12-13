@@ -1,7 +1,7 @@
 {
   "game": "Silver Palace",
   "version": "1.0",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-14",
   "global_launch_utc8": "2026-12-14T11:00:00+08:00",
   "source": "Official Dec 5 preview stream, Dec 11 35M milestone, and Dec 12 4-language Version 1.0 Calendar & probability notices",
   "server_resets": {
@@ -10,7 +10,11 @@
   },
   "currency": {
     "name": "Reactor Crystal",
-    "cost_per_pull": 160
+    "cost_per_pull": 160,
+    "cbt2_obsolete_cost_per_pull": 360,
+    "version_1_0_100_pity_crystals": 16000,
+    "cbt2_obsolete_100_pity_crystals": 36000,
+    "verification_note": "Version 1.0 is 160 Reactor Crystals per pull (16,000 for 100-pull limited guarantee). CBT2 charts quoting 360 per pull (36,000 for 100 pity) are obsolete. Off-banner 5-star pulls do not reset the limited 100-pull counter."
   },
   "pity_rules": {
     "novice_beginner_banner": {

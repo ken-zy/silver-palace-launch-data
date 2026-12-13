@@ -1,6 +1,6 @@
 # silver-palace-launch-data
 
-Community-maintained JSON datasets for **Silver Palace** (Pre-download: Live Dec 11, 2026 | Global Launch: Dec 14, 2026 at 11:00 UTC+8), sourced strictly from official broadcasts, Dec 11 Global Launch & PS5 FAQs, Dec 12 4-language Version 1.0 Calendar & probability notices, live store pages, and hands-on pre-download checks. Used by **[Silver Palace Lab](https://silverpalacelab.com/)** (an independent, ad-free web toolkit).
+Community-maintained JSON datasets for **Silver Palace** (Pre-download: Live Dec 11, 2026 | Global Launch: Dec 14, 2026 at 11:00 UTC+8), sourced strictly from official broadcasts, Dec 11 Global Launch & PS5 FAQs, Dec 12 4-language Version 1.0 Calendar & probability notices, live store pages, and hands-on pre-download checks. Used by **[Silver Palace Lab](https://silverpalacelab.com/)** (an independent, free, no-login, no pop-up ads web toolkit). Studio updates: [@GachaToolLab](https://x.com/GachaToolLab).
 
 ## Dec 12 Official Version 1.0 Calendar, Resets & Rates
 
@@ -17,6 +17,12 @@ Community-maintained JSON datasets for **Silver Palace** (Pre-download: Live Dec
 | **Dec 14 – Jan 25, 05:59** | *Starlight Gleaning* (Cosmetic Pool) | **First draw FREE**, zero combat stats (F2P: claim the free draw and stop). |
 | **Dec 14 – Feb 17, 03:59:59** | *Truthfinder's Warrant* (Battle Pass) | Paid unlock closes at `02:59:59` server time on Feb 17. |
 | **Jan 25, 2027** | Version 1.1: *Of Bygone Dreams and First Snow* | Debuts new 5★ **Bunsen** (`분젠` / `ブンゼン` / `絆生`). |
+
+## Dec 14 Launch-Day Checks
+
+- **160 Crystals/pull is the 1.0 rate (not CBT2 360).** Older Dichotomy Beta charts quote 360 Crystals per pull (36,000 for 100 pity). Version 1.0 uses **160 Reactor Crystals per pull** (16,000 for the 100-pull limited guarantee). An off-banner 5★ on the limited character banner does not reset that 100-pull counter.
+- **PC Dec 13 pre-launch patch:** about **13 GB** on top of the Dec 11 `41.66 GB` base client. Re-open the official launcher before servers go live. Unpack peak is still **115 GB** free SSD.
+- **Local Pull Tracker:** free, no-login, 4-banner history in the browser (`localStorage` + JSON backup). Off-banner 5★ pulls keep the 100/80 hard guarantee.
 
 ## Dec 11 Verified Pre-Download & Storage Summary
 
@@ -46,6 +52,10 @@ python3 scripts/validate_data.py
 | Route | Purpose |
 | :--- | :--- |
 | `/` | Launch countdown & hub (`https://silverpalacelab.com/`) |
+| `/pull-tracker/` | Local 4-banner pull tracker, no login (`https://silverpalacelab.com/pull-tracker/`) |
+| `/ko/pull-tracker/` | Korean pull tracker (`https://silverpalacelab.com/ko/pull-tracker/`) |
+| `/ja/pull-tracker/` | Japanese pull tracker (`https://silverpalacelab.com/ja/pull-tracker/`) |
+| `/zh-tw/pull-tracker/` | Traditional Chinese pull tracker (`https://silverpalacelab.com/zh-tw/pull-tracker/`) |
 | `/events/` | 1.0 Official Events Calendar with local timezone conversion & `.ics` export (`https://silverpalacelab.com/events/`) |
 | `/pre-download-guide/` | Dec 11 verified sizes, official download links, PS5 FAQ (`https://silverpalacelab.com/pre-download-guide/`) |
 | `/device-checker/` | PC / Android / iOS / PS5 specs & storage checker (`https://silverpalacelab.com/device-checker/`) |

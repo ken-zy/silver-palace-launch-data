@@ -1,8 +1,8 @@
 {
   "game": "Silver Palace",
   "version": "1.0",
-  "last_verified": "2026-12-11",
-  "source": "Official Dec 11 Global Launch & PS5 FAQs, live store pages, and hands-on Dec 11 pre-download measurements",
+  "last_verified": "2026-12-14",
+  "source": "Official Dec 11 Global Launch & PS5 FAQs, live store pages, hands-on Dec 11 pre-download measurements, and the Dec 13 PC pre-launch patch",
   "pre_download_date": "2026-12-11",
   "global_launch_date": "2026-12-14",
   "global_launch_utc8": "2026-12-14T11:00:00+08:00",
@@ -29,11 +29,12 @@
       "storage": {
         "launcher_installer_mb": 233.14,
         "verified_preload_download_gb": 41.66,
+        "dec13_prelaunch_patch_gb_approx": 13,
         "installed_gb": 65,
         "unpack_buffer_gb": 50,
         "peak_required_gb": 115,
         "ssd_strongly_recommended": true,
-        "notes": "Hands-on verified Dec 11: SilverPalace_1.2.8_2345.exe (233.14 MB) downloads a 41.66 GB client (v1.0.0.0) and requires 115.00 GB free SSD space to unpack. Launcher checks NVIDIA drivers (596.49+ recommended). Uninstall prior Dichotomy Beta clients first."
+        "notes": "Hands-on verified Dec 11: SilverPalace_1.2.8_2345.exe (233.14 MB) downloads a 41.66 GB client (v1.0.0.0) and requires 115.00 GB free SSD space to unpack. A further ~13 GB pre-launch patch rolled out on Dec 13; re-open the launcher before server open. Launcher checks NVIDIA drivers (596.49+ recommended). Uninstall prior Dichotomy Beta clients first."
       }
     },
     "android": {
