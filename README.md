@@ -63,10 +63,20 @@ python3 scripts/validate_data.py
 | `/banners/` | 1.0 Cinderella vs. Red Rose banner overview (`https://silverpalacelab.com/banners/`) |
 | `/reroll-guide/` | Reroll odds & time estimate (`https://silverpalacelab.com/reroll-guide/`) |
 | `/redeem-codes/` | Verified codes including `SILVERPALACE1214` (`https://silverpalacelab.com/redeem-codes/`) |
+| `/vitality-timer/` | [Client-side 4-timezone daily reset & vitality recovery timer](https://silverpalacelab.com/vitality-timer/) |
+| `/cases/safe-codes/` | [Spoiler-free 32-safe password lookup index for Silvernia](https://silverpalacelab.com/cases/safe-codes/) |
 | `/web-event-guide/` | Mystery Unveiled web event guide (`https://silverpalacelab.com/web-event-guide/`) |
+| `/ko/codes/` & `/ko/reroll-guide/` | Korean [live redeem codes](https://silverpalacelab.com/ko/codes/) & [reroll guide](https://silverpalacelab.com/ko/reroll-guide/) |
 | `/ko/events/`, `/ko/specs/`, `/ko/bm-calculator/` | Korean events calendar, specs & BM calculators (`https://silverpalacelab.com/ko/events/`, `https://silverpalacelab.com/ko/specs/`, `https://silverpalacelab.com/ko/bm-calculator/`) |
-| `/ja/` & `/ja/events/` | Japanese hub & 1.0 events calendar (`https://silverpalacelab.com/ja/`, `https://silverpalacelab.com/ja/events/`) |
+| `/ja/`, `/ja/codes/`, `/ja/vitality-timer/` & `/ja/events/` | Japanese hub (`https://silverpalacelab.com/ja/`), [redeem codes](https://silverpalacelab.com/ja/codes/), [vitality & reset timer](https://silverpalacelab.com/ja/vitality-timer/) & 1.0 events calendar (`https://silverpalacelab.com/ja/events/`) |
 | `/zh-tw/` & `/zh-tw/events/` | Traditional Chinese hub & 1.0 events calendar (`https://silverpalacelab.com/zh-tw/`, `https://silverpalacelab.com/zh-tw/events/`) |
+
+## Related Companion Mirrors & Technical Notes
+
+- [`gacha-pity-math` on npm](https://www.npmjs.com/package/gacha-pity-math) — Zero-dependency JS/TS library implementing the 50/80/100 pity carry-over and off-banner rules modeled in this dataset.
+- [Launch-Day Survival Guide (beehiiv)](https://gachatoollab.beehiiv.com/p/silver-palace-launch-day-survival-guide-13-gb-pc-patch-ps5-login-rules-160-vs-360-fact-check-local-p) — Compact field note covering the 13 GB PC pre-launch patch, PS5 login rules, and the 160 vs. 360 crystal rate check.
+- [Launch Utility Kit Notes (beehiiv)](https://gachatoollab.beehiiv.com/p/silver-palace-launch-utility-kit-ps5-glossary-tierlist-pegasus) — Summary of PS5 account binding steps, 1.0 terminology glossary, tier list maker, and Pegasus movement tips.
+- [GachaToolLab Public Channel (Telegram)](https://t.me/s/GachaToolLab) — Short release-window change logs when live codes, timers, or banner notices update.
 
 ## Reference Notes
 
