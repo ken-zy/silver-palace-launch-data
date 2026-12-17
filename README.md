@@ -22,7 +22,7 @@ Community-maintained JSON datasets for **Silver Palace** (Pre-download: Live Dec
 
 - **160 Crystals/pull is the 1.0 rate (not CBT2 360).** Older Dichotomy Beta charts quote 360 Crystals per pull (36,000 for 100 pity). Version 1.0 uses **160 Reactor Crystals per pull** (16,000 for the 100-pull limited guarantee). An off-banner 5★ on the limited character banner does not reset that 100-pull counter.
 - **PC Dec 13 pre-launch patch:** about **13 GB** on top of the Dec 11 `41.66 GB` base client. Re-open the official launcher before servers go live. Unpack peak is still **115 GB** free SSD.
-- **Local Pull Tracker:** free, no-login, 4-banner history in the browser (`localStorage` + JSON backup). Off-banner 5★ pulls keep the 100/80 hard guarantee.
+- **Local Pull Tracker & Day-3 Updates (238 indexable pages across EN/KO/JA/ZH-TW):** free, no-login, 4-banner history in the browser (`localStorage` + JSON backup), plus **36 verified fixed safe passwords** (`9999` Act IV Tiger's Lair & `9742` South Church Sewer) and the **240 Vitality + 300 Free-Time Schedule** dual reset timer.
 
 ## Dec 11 Verified Pre-Download & Storage Summary
 
@@ -64,12 +64,18 @@ python3 scripts/validate_data.py
 | `/reroll-guide/` | Reroll odds & time estimate (`https://silverpalacelab.com/reroll-guide/`) |
 | `/redeem-codes/` | Verified codes including `SILVERPALACE1214` (`https://silverpalacelab.com/redeem-codes/`) |
 | `/vitality-timer/` | [Client-side 4-timezone daily reset & vitality recovery timer](https://silverpalacelab.com/vitality-timer/) |
-| `/cases/safe-codes/` | [Spoiler-free 32-safe password lookup index for Silvernia](https://silverpalacelab.com/cases/safe-codes/) |
+| `/cases/safe-codes/` | [Spoiler-free 36-safe password lookup index for Silvernia (incl. Act IV `9999` & Sewer `9742`)](https://silverpalacelab.com/cases/safe-codes/) |
 | `/web-event-guide/` | Mystery Unveiled web event guide (`https://silverpalacelab.com/web-event-guide/`) |
 | `/ko/codes/` & `/ko/reroll-guide/` | Korean [live redeem codes](https://silverpalacelab.com/ko/codes/) & [reroll guide](https://silverpalacelab.com/ko/reroll-guide/) |
 | `/ko/events/`, `/ko/specs/`, `/ko/bm-calculator/` | Korean events calendar, specs & BM calculators (`https://silverpalacelab.com/ko/events/`, `https://silverpalacelab.com/ko/specs/`, `https://silverpalacelab.com/ko/bm-calculator/`) |
 | `/ja/`, `/ja/codes/`, `/ja/vitality-timer/` & `/ja/events/` | Japanese hub (`https://silverpalacelab.com/ja/`), [redeem codes](https://silverpalacelab.com/ja/codes/), [vitality & reset timer](https://silverpalacelab.com/ja/vitality-timer/) & 1.0 events calendar (`https://silverpalacelab.com/ja/events/`) |
 | `/zh-tw/` & `/zh-tw/events/` | Traditional Chinese hub & 1.0 events calendar (`https://silverpalacelab.com/zh-tw/`, `https://silverpalacelab.com/zh-tw/events/`) |
+| `/banner-roadmap/` | Version 1.0–1.1 banner schedule & Bunsen archive (`https://silverpalacelab.com/banner-roadmap/`) |
+| `/motives-weapons/` | Official 5★ & 4★ Motives & weapon-category reference (`https://silverpalacelab.com/motives-weapons/`) |
+| `/cloud-mac-linux/` | GeForce NOW, Mac & Linux cloud play status (`https://silverpalacelab.com/cloud-mac-linux/`) |
+| `/crash-fix-troubleshooting/` | Launch crash, shader compile & UE5 troubleshooting (`https://silverpalacelab.com/crash-fix-troubleshooting/`) |
+| `/gacha-unlock-rewards/` | First-30-minute gacha unlock milestone & early crystal claims (`https://silverpalacelab.com/gacha-unlock-rewards/`) |
+| `/ko/` | Korean hub (`https://silverpalacelab.com/ko/`) |
 
 ## Related Companion Mirrors & Technical Notes
 
